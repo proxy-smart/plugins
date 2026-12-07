@@ -57,11 +57,6 @@ Which tools are actually reachable is configurable per deployment: the endpoint 
 allowlist or a blocklist, and read-only GET routes can additionally be exposed as MCP
 resources. An administrator can narrow the surface without changing this plugin.
 
-Each FHIR server can also serve its own scoped endpoint at `/fhir/{server_id}/mcp`, exposing
-`fhir_read`, `fhir_search`, `fhir_create`, and `fhir_update` for that server, gated by the
-signed-in user's SMART scopes. Add it as a second entry when you want an assistant working
-against FHIR data rather than against the deployment's configuration.
-
 ## Layout
 
 ```
